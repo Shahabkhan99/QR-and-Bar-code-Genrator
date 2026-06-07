@@ -35,6 +35,7 @@ Run the following pip command to install the necessary libraries:
 
 Bash
 pip install customtkinter qrcode[pil] python-barcode pillow
+
 💻 Usage Instructions
 1. Launch the Application:
 Run the script from your terminal:
