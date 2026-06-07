@@ -118,6 +118,15 @@ class AppUI(ctk.CTk):
         self.build_qr_tab()
         self.build_barcode_tab()
 
+    # --- NEW: Footer Signature ---
+        self.footer = ctk.CTkLabel(
+            self, 
+            text="ver. 3.0 by SGAI.", 
+            font=("Arial", 12, "italic"), 
+            text_color="gray"
+        )
+        self.footer.pack(side="bottom", pady=(0, 10))
+
     # --- TAB 1: QR Code ---
     def build_qr_tab(self):
         # 1. Type Selection (Dropdown)
