@@ -38,7 +38,7 @@ class AdvancedCodeGenerator:
         
         save_path = self._get_next_filename("QR_Code")
         
-        qr = qrcode.QRCode(version=None, error_correction=qrcode.constants.ERROR_CORRECT_H, box_size=size_scale, border=4)
+        qr = qrcode.QRCode(version=None, error_correction=qrcode.constants.ERROR_CORRECT_H, box_size=size_scale, border=1)
         qr.add_data(data)
         qr.make(fit=True)
 
